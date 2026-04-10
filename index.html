@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22hsl(241%2C72%25%2C58%25)%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22hsl(271%2C72%25%2C48%25)%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22url(%23g)%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2244%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2Csans-serif%22%20font-size%3D%2236%22%20font-weight%3D%22700%22%20fill%3D%22%23fff%22%3EA%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ann&apos;s Bridge Book — Made Media Group">
+<meta property="og:description" content="Ann&apos;s Bridge Book — Made Media Group | deployed with HTMLaunch">
+<meta property="og:url" content="https://G2GA-069.github.io/ann-bridge-book/">
+<meta property="og:image" content="https://api.htmlaunch.com/card/G2GA-069/ann-bridge-book">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ann&apos;s Bridge Book — Made Media Group">
+<meta name="twitter:description" content="Ann&apos;s Bridge Book — Made Media Group | deployed with HTMLaunch">
+<meta name="twitter:image" content="https://api.htmlaunch.com/card/G2GA-069/ann-bridge-book">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ann's Bridge Book — Made Media Group</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf8f4;--surface:#fff;--surface2:#f3f0ea;--border:#ddd5c8;
+  --text:#1a1714;--dim:#7a7165;--accent:#b44a1e;--accent2:#1e6eb4;
+  --green:#2a7a3a;--red:#a03030;--gold:#8a6d2e;
+  --mono:'IBM Plex Mono',monospace;--serif:'Newsreader',Georgia,serif;
+  --shadow:0 2px 12px rgba(0,0,0,.06);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font:16px/1.7 var(--serif);max-width:1100px;margin:0 auto;padding:2rem}
+h1{font-family:var(--mono);font-size:.95rem;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.2em;margin-bottom:.1rem}
+h2{font-family:var(--mono);font-size:.72rem;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.18em;margin:3rem 0 1rem;padding-bottom:.4rem;border-bottom:2px solid var(--border)}
+h3{font-family:var(--mono);font-size:.68rem;font-weight:600;color:var(--dim);text-transform:uppercase;letter-spacing:.12em;margin:1.8rem 0 .6rem}
+.subtitle{font-size:1.05rem;color:var(--dim);margin-bottom:.3rem}
+.meta{font-family:var(--mono);font-size:.65rem;color:var(--dim);margin-bottom:2.5rem}
+p{margin-bottom:.9rem}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin:1rem 0}
+.card{background:var(--surface);border:1px solid var(--border);padding:1.1rem 1.3rem;border-radius:6px;box-shadow:var(--shadow)}
+.card-label{font-family:var(--mono);font-size:.6rem;color:var(--dim);text-transform:uppercase;letter-spacing:.12em;margin-bottom:.3rem}
+.card-val{font-family:var(--mono);font-size:1.5rem;font-weight:700}
+.card-sub{font-family:var(--mono);font-size:.62rem;color:var(--dim);margin-top:.15rem}
+table{width:100%;border-collapse:collapse;margin:.8rem 0 1.3rem;font-size:.84rem}
+th{font-family:var(--mono);font-size:.6rem;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);text-align:right;padding:.45rem .6rem;border-bottom:2px solid var(--border)}
+th:first-child{text-align:left}
+td{padding:.4rem .6rem;border-bottom:1px solid #ece8e0;text-align:right;font-family:var(--mono);font-size:.78rem}
+td:first-child{text-align:left;font-family:var(--serif);font-size:.84rem}
+tr.total td{border-top:2px solid var(--accent);font-weight:700;color:var(--accent)}
+tr.sub td{border-top:1px solid var(--border);font-weight:600}
+tr.spacer td{border:none;padding:.3rem;background:transparent}
+tr.section-head td{background:var(--surface2);font-family:var(--mono);font-size:.62rem;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);padding:.5rem .6rem;text-align:left;border:none;font-weight:600}
+.neg{color:var(--red)}.pos{color:var(--green)}.dim{color:var(--dim)}.accent{color:var(--accent)}
+.ann{background:#fdf6ee;border:1px solid #e8d8b8;border-left:4px solid var(--gold);padding:1rem 1.2rem;margin:1.2rem 0;border-radius:0 6px 6px 0;font-size:.88rem;line-height:1.75}
+.ann strong{color:var(--gold)}
+.ann.red{border-left-color:var(--red);background:#fdf0f0}.ann.red strong{color:var(--red)}
+.ann.blue{border-left-color:var(--accent2);background:#f0f6fd}.ann.blue strong{color:var(--accent2)}
+.ann.green{border-left-color:var(--green);background:#f0fdf4}.ann.green strong{color:var(--green)}
+.tag{font-family:var(--mono);font-size:.55rem;padding:.12rem .4rem;border:1px solid var(--border);border-radius:3px;color:var(--dim);display:inline-block;margin-right:.25rem;vertical-align:middle}
+.tag.src{border-color:var(--accent2);color:var(--accent2)}
+.tag.use{border-color:var(--accent);color:var(--accent)}
+.waterfall{margin:1.5rem 0 2rem}
+.wf-bar{display:flex;align-items:center;margin:.35rem 0;font-family:var(--mono);font-size:.72rem}
+.wf-label{width:260px;text-align:right;padding-right:1rem;font-size:.75rem;font-family:var(--serif)}
+.wf-track{flex:1;position:relative;height:28px;background:#f5f2ec;border-radius:3px;overflow:visible}
+.wf-fill{position:absolute;height:100%;border-radius:3px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:600;font-size:.65rem;min-width:40px;transition:all .4s cubic-bezier(.16,1,.3,1)}
+.wf-amt{position:absolute;right:-80px;top:50%;transform:translateY(-50%);font-size:.7rem;color:var(--dim);width:75px;text-align:left}
+.wf-fill.src{background:var(--accent2)}.wf-fill.use{background:var(--accent)}.wf-fill.bridge{background:var(--gold)}.wf-fill.eo{background:#7a5a2e}.wf-fill.vl{background:#5a7a2e}.wf-fill.neg{background:var(--red)}.wf-fill.cash{background:var(--green)}
+.interactive{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:1.5rem;margin:1.5rem 0;box-shadow:var(--shadow)}
+.interactive label{font-family:var(--mono);font-size:.65rem;text-transform:uppercase;letter-spacing:.1em;color:var(--dim);display:block;margin-bottom:.2rem}
+.interactive input[type=range]{width:100%;margin:.3rem 0 .1rem;accent-color:var(--accent)}
+.interactive .val{font-family:var(--mono);font-size:1rem;font-weight:700;color:var(--accent);text-align:center}
+.slider-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.2rem;margin:.8rem 0}
+.slider-group{text-align:center}
+#result-grid{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:.8rem;margin-top:1.2rem}
+#result-grid .card{padding:.8rem;text-align:center}
+.divider{height:1px;background:linear-gradient(90deg,var(--accent),transparent);margin:3rem 0 2rem}
+details{margin:1rem 0}
+details summary{font-family:var(--mono);font-size:.72rem;font-weight:600;color:var(--accent2);cursor:pointer;padding:.5rem 0;text-transform:uppercase;letter-spacing:.1em}
+details[open] summary{margin-bottom:.5rem}
+pre{background:var(--surface2);padding:1rem;border-radius:6px;overflow-x:auto;font-family:var(--mono);font-size:.72rem;line-height:1.6;margin:.8rem 0}
+@media(max-width:800px){.grid,.slider-row{grid-template-columns:1fr}#result-grid{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+
+<h1>Ann's Bridge Book</h1>
+<p class="subtitle">S&U ↔ Balance Sheet ↔ EV-Equity Bridge — Made Media Group</p>
+<div class="meta">Model v6 · Option 1 (3.5x) · Prepared for pre-IC study · Sources: GROUP sheet, Model sheet, Cases sheet</div>
+
+<!-- ============================================================ -->
+<h2>§0 — The Mental Model (Read This First)</h2>
+
+<div class="ann">
+<strong>Ann — here's the thing nobody teaches you clearly:</strong> The S&U, the balance sheet, and the EV-equity bridge are three views of the <em>same economic reality</em>. They must reconcile. If they don't, something is wrong. The S&U tells you how you fund the deal. The balance sheet tells you what the company actually has. The bridge tells you what the sellers actually receive. These are connected by one simple identity:<br><br>
+<code style="background:#fff;padding:.3rem .5rem;border-radius:3px;font-size:.85rem;"><strong>Equity Value to Seller = EV + Net Cash − Restricted Cash − NWC Adjustment − Transaction Costs</strong></code><br><br>
+Everything below is just unpacking this identity for Made Media, showing you where every number comes from in the actual balance sheet, and teaching you to spot when something is missing or wrong.
+</div>
+
+<div class="ann blue">
+<strong>Why does this matter so much?</strong> Because the EV is a negotiated number (multiple × EBITDA). But the equity value — what the sellers actually take home — depends on dozens of balance sheet items that can move between signing and closing. The bridge is where the real money gets made or lost. A sloppy bridge can mean you overpay by £200-500k. On a £2.4m deal, that's 10-20% of the EV.
+</div>
+
+<!-- ============================================================ -->
+<h2>§1 — The Balance Sheet: Where Every Number Lives</h2>
+
+<p>Before we touch the S&U, we need to understand exactly what's on the group consolidated balance sheet at the latest date (16 March 2026). Every single line item has been classified by the model into one of five categories: <span class="tag">FA</span> Fixed Asset, <span class="tag">DEBT</span> Debt-like, <span class="tag">Equity</span> Equity-like, <span class="tag">WC - OWA</span> Operating Working Capital Asset, <span class="tag">WC - OWL</span> Operating Working Capital Liability.</p>
+
+<h3>Fixed Assets (Net)</h3>
+<table>
+<tr><th>Item</th><th>£</th><th>Class</th><th>Bridge Treatment</th></tr>
+<tr><td>Fixed Asset Investment</td><td>47,122</td><td><span class="tag">FA</span></td><td>Stays in business. Part of EV.</td></tr>
+<tr><td>F&F (net of depn)</td><td>0</td><td><span class="tag">FA</span></td><td>Fully depreciated.</td></tr>
+<tr><td>Office Equipment (net of depn)</td><td>21,735</td><td><span class="tag">FA</span></td><td>Stays in business.</td></tr>
+<tr><td>Shares in Basker + CH</td><td>1,550</td><td><span class="tag">Equity</span></td><td>Cancelled on consolidation.</td></tr>
+<tr><td>Interco: CH owes MML</td><td class="neg">167,801</td><td><span class="tag">DEBT</span></td><td class="neg"><strong>Bridge deduction.</strong></td></tr>
+<tr><td>Interco: Basker owes MML</td><td class="neg">320,000</td><td><span class="tag">DEBT</span></td><td class="neg"><strong>Bridge deduction.</strong></td></tr>
+<tr><td>Basker unpaid share capital</td><td>(750)</td><td><span class="tag">Equity</span></td><td>Negligible.</td></tr>
+</table>
+
+<div class="ann red">
+<strong>The intercompany loans (£488k total) are the single most important bridge item.</strong> These are loans from Made Media Ltd (the target) to CrowdHandler and Basker (sister entities the sellers also control). The cash left the target and went to fund SaaS development. It's economically identical to the sellers paying themselves a £488k dividend and then lending it back. The cash is NOT in the business. Therefore the buyer deducts it from what they pay, because they're buying a business that should have £488k more cash than it actually does. The model v6 captures this in the GROUP sheet rows 101-123 — but let's trace it step by step.
+</div>
+
+<h3>Cash (The Most Important Line)</h3>
+<table>
+<tr><th>Entity</th><th>Cash (£)</th><th>Notes</th></tr>
+<tr><td>Made Media Ltd</td><td>1,196,752</td><td>UK bank accounts, Revolut GBP/USD/EUR/PLN/AUD</td></tr>
+<tr><td>Made Media Inc (at 1.35 FX)</td><td>607,981</td><td>$820,774 converted. US checking + Revolut USD/CAD</td></tr>
+<tr><td>CrowdHandler Ltd</td><td>104,026</td><td>Revolut EUR/GBP/USD</td></tr>
+<tr><td>Basker Ltd</td><td>10,022</td><td>Revolut GBP/USD/AUD</td></tr>
+<tr class="total"><td>Group Cash</td><td>1,918,781</td><td>= GROUP BS row 38</td></tr>
+</table>
+
+<div class="ann">
+<strong>The model v6 bridge does this:</strong><br>
+Gross cash: £1,918,781<br>
+Less: Minimum cash (stays in business): (£250,000)<br>
+= <strong>Net cash to bridge: £1,649,811</strong> ← This is what inflates the equity value above EV.<br><br>
+Think of it this way: you're paying for the <em>enterprise</em> (the operating business worth 3.5× EBITDA), but the business also happens to have £1.65m of excess cash sitting in its bank accounts that the sellers get to keep. So the total equity value is EV + excess cash.
+</div>
+
+<h3>Net Working Capital (The Tricky Bit)</h3>
+<table>
+<tr><th>Item</th><th>£</th><th>Class</th></tr>
+<tr><td>Accounts Receivable</td><td>698,037</td><td><span class="tag">WC - OWA</span></td></tr>
+<tr><td>Accrued Income</td><td>173,317</td><td><span class="tag">WC - OWA</span></td></tr>
+<tr><td>Prepayments + Other</td><td>118,104</td><td><span class="tag">WC - OWA</span></td></tr>
+<tr class="sub"><td>Total OWA</td><td><strong>989,458</strong></td><td></td></tr>
+<tr class="spacer"><td></td><td></td><td></td></tr>
+<tr><td>Accounts Payable</td><td>(417,378)</td><td><span class="tag">WC - OWL</span></td></tr>
+<tr><td>Accruals</td><td>(7,804)</td><td><span class="tag">WC - OWL</span></td></tr>
+<tr><td>Deferred Income</td><td>(834,003)</td><td><span class="tag">WC - OWL</span></td></tr>
+<tr><td>PAYE/NI/Pension/VAT/Tax/Other</td><td>65,924</td><td><span class="tag">WC - OWL</span></td></tr>
+<tr class="sub"><td>Total OWL</td><td><strong>(1,193,762)</strong></td><td></td></tr>
+<tr class="total"><td>Net Operating WC (NOWC)</td><td class="neg"><strong>(204,303)</strong></td><td></td></tr>
+</table>
+
+<div class="ann green">
+<strong>Negative NWC is a good thing here.</strong> It means the business collects cash from clients (via deferred income / prepayments) <em>before</em> it has to pay its own bills. The £834k of deferred income is the star — it's an interest-free loan from clients. This business finances itself.<br><br>
+<strong>The NWC adjustment in the bridge:</strong> The model sets "normalised" NWC at zero and current NWC at (£204k). Since current is below normal, the adjustment is (£204k) — meaning the sellers owe the buyer £204k because they're handing over a business with less working capital than "normal." In practice, this is aggressive — a fairer normalised NWC might be (£100k) given the structural negative NWC, which would reduce the adjustment. This is a negotiation point.
+</div>
+
+<!-- ============================================================ -->
+<h2>§2 — The EV-Equity Bridge (v6, Option 1)</h2>
+
+<div class="waterfall">
+<div class="wf-bar"><div class="wf-label"><strong>Enterprise Value</strong></div><div class="wf-track"><div class="wf-fill src" style="left:0;width:62%">3.5× £675k</div></div><div class="wf-amt"><strong>£2,361,313</strong></div></div>
+<div class="wf-bar"><div class="wf-label">+ Net cash (gross − min)</div><div class="wf-track"><div class="wf-fill cash" style="left:0;width:43%">+£1.65m</div></div><div class="wf-amt pos">£1,649,811</div></div>
+<div class="wf-bar"><div class="wf-label">− NWC adjustment</div><div class="wf-track"><div class="wf-fill neg" style="left:0;width:5%">−£204k</div></div><div class="wf-amt neg">(£204,303)</div></div>
+<div class="wf-bar" style="border-top:2px solid var(--accent);padding-top:.4rem"><div class="wf-label"><strong style="color:var(--accent)">= Total Equity Value to Sellers</strong></div><div class="wf-track"><div class="wf-fill" style="background:var(--accent);left:0;width:100%">£3.81m</div></div><div class="wf-amt"><strong>£3,806,820</strong></div></div>
+</div>
+
+<div class="ann">
+<strong>Now decompose that £3.81m — how do sellers actually receive it?</strong><br><br>
+<strong>Day 1 (cash at completion):</strong><br>
+&nbsp;&nbsp;Net cash from the business: £1,649,811<br>
+&nbsp;&nbsp;+ New financing proceeds that flow to sellers: £1,617,281<br>
+&nbsp;&nbsp;= <strong>£3,267,091 in their bank account on Day 1</strong><br><br>
+<strong>Deferred (paid over next 3 years):</strong><br>
+&nbsp;&nbsp;Earn-out (3 tranches × £112k): £337,330<br>
+&nbsp;&nbsp;Vendor Loan (bullet Yr3): £202,398<br>
+&nbsp;&nbsp;= <strong>£539,729 paid later</strong><br><br>
+<strong>Check: £3,267,091 + £539,729 = £3,806,820</strong> ✓
+</div>
+
+<h3>Detailed Bridge Walkthrough</h3>
+<table>
+<tr><th>Line</th><th>£</th><th>× EBITDA</th><th>% of Total</th></tr>
+<tr class="section-head"><td colspan="4">Headline Valuation</td></tr>
+<tr><td>LTM Adj. EBITDA</td><td>674,661</td><td>1.0×</td><td></td></tr>
+<tr><td>Entry Multiple</td><td></td><td>3.5×</td><td></td></tr>
+<tr><td><strong>Enterprise Value</strong></td><td><strong>2,361,313</strong></td><td>3.5×</td><td>62.0%</td></tr>
+<tr class="section-head"><td colspan="4">Balance Sheet Adjustments (EV → Equity)</td></tr>
+<tr><td>Gross Cash in business</td><td class="pos">1,918,781</td><td>2.84×</td><td></td></tr>
+<tr><td>Less: Minimum cash (stays)</td><td class="neg">(250,000)</td><td>(0.37×)</td><td></td></tr>
+<tr><td>= Net excess cash to sellers</td><td class="pos"><strong>1,649,811</strong></td><td>2.45×</td><td>43.3%</td></tr>
+<tr class="spacer"><td></td><td></td><td></td><td></td></tr>
+<tr><td>NWC: Normalised level</td><td>0</td><td></td><td></td></tr>
+<tr><td>NWC: Actual at close</td><td class="neg">(204,303)</td><td></td><td></td></tr>
+<tr><td>= NWC adjustment (seller owes buyer)</td><td class="neg"><strong>(204,303)</strong></td><td>(0.30×)</td><td>(5.4%)</td></tr>
+<tr class="total"><td>Total Equity Value to Sellers</td><td>3,806,820</td><td>5.64×</td><td>100%</td></tr>
+<tr class="section-head"><td colspan="4">Form of Consideration (How They Get Paid)</td></tr>
+<tr><td>Cash at completion (Day 1)</td><td>3,267,091</td><td>4.84×</td><td>85.8%</td></tr>
+<tr><td>Earn-out (deferred, 3 yrs)</td><td>337,330</td><td>0.50×</td><td>8.9%</td></tr>
+<tr><td>Vendor Loan (deferred, Yr3 bullet)</td><td>202,398</td><td>0.30×</td><td>5.3%</td></tr>
+<tr class="total"><td>Total (= Equity Value check)</td><td>3,806,820</td><td>5.64×</td><td>100%</td></tr>
+</table>
+
+<div class="ann red">
+<strong>The interco loans (£488k) are NOT explicitly deducted in this bridge.</strong> The model's logic is that they're implicitly captured: the cash balance is lower than it would otherwise be <em>because</em> MML lent money to CH and Basker. So the net cash line already reflects the extraction. This is the "measuring the same thing from different angles" principle. However, this only works if the interco is truly irrecoverable. CrowdHandler has £104k cash and could repay most of its £168k loan. If that happens pre-close, the group cash goes up and the interco asset goes down — net effect on bridge is zero. For Basker (£320k, net assets negative £357k), the loan is genuinely gone. Confirm with DD counsel whether to show it explicitly or let the cash line handle it.
+</div>
+
+<!-- ============================================================ -->
+<h2>§3 — Sources & Uses (The Funding Side)</h2>
+
+<div class="ann blue">
+<strong>The S&U answers a different question from the bridge.</strong> The bridge tells you what sellers receive. The S&U tells you how you <em>fund</em> the deal. They connect through one identity: Total Sources = Total Uses, and the equity cheque is the plug that makes it balance. Let me show you exactly how.
+</div>
+
+<div class="grid">
+<div>
+<h3>Sources (Where the money comes from)</h3>
+<table>
+<tr><th>Source</th><th>£</th><th>× EBITDA</th><th>%</th></tr>
+<tr><td>Bridge (= min cash)</td><td>250,000</td><td>0.37×</td><td>8.7%</td></tr>
+<tr><td>Bank Financing</td><td>826,459</td><td>1.22×</td><td>28.7%</td></tr>
+<tr><td>Earn-out</td><td>337,330</td><td>0.50×</td><td>11.7%</td></tr>
+<tr><td>Vendor Loan</td><td>202,398</td><td>0.30×</td><td>7.0%</td></tr>
+<tr><td><strong>Equity</strong> (the plug)</td><td><strong>1,261,654</strong></td><td>1.87×</td><td>43.8%</td></tr>
+<tr class="total"><td>Total Sources</td><td>2,877,842</td><td>4.27×</td><td>100%</td></tr>
+</table>
+</div>
+<div>
+<h3>Uses (Where the money goes)</h3>
+<table>
+<tr><th>Use</th><th>£</th><th>× EBITDA</th><th>%</th></tr>
+<tr><td>Purchase Price (= EV)</td><td>2,361,313</td><td>3.50×</td><td>82.1%</td></tr>
+<tr><td>Minimum Cash Injection</td><td>250,000</td><td>0.37×</td><td>8.7%</td></tr>
+<tr><td>Transaction Costs</td><td>250,000</td><td>0.37×</td><td>8.7%</td></tr>
+<tr><td>Financing Costs</td><td>16,529</td><td>0.02×</td><td>0.6%</td></tr>
+<tr class="total"><td>Total Uses</td><td>2,877,842</td><td>4.27×</td><td>100%</td></tr>
+</table>
+</div>
+</div>
+
+<div class="ann">
+<strong>Key conceptual points:</strong><br><br>
+<strong>1. The earn-out IS a source but NOT a Day-1 source.</strong> In the old model (v2), this was incorrectly treated as Day-1 funding. In v6, it's correctly classified as deferred consideration — it's a source because it's part of how you "fund" the total deal, but the cash doesn't move on Day 1. It's a promise to pay the sellers later if EBITDA milestones are hit.<br><br>
+<strong>2. The vendor loan IS a source but NOT Day-1 cash.</strong> Same logic. The sellers are effectively "lending" you part of the purchase price by accepting deferred payment. They receive £202k in Year 3 instead of at completion.<br><br>
+<strong>3. The bridge (£250k) IS a source AND a use simultaneously.</strong> You're raising £250k of equity (source) and immediately injecting it into the business as minimum working capital (use). It nets to zero in terms of cash to sellers but it's essential because the business needs cash to operate on Day 2.<br><br>
+<strong>4. The equity cheque (£1.26m) is the residual plug.</strong> Total uses minus all non-equity sources = equity needed. This is the number that determines your return profile. Every £1 you reduce the EV, or every £1 more you can raise in debt, is £1 less equity needed — which improves your MOIC.
+</div>
+
+<details>
+<summary>Deep dive: Why Sources = Uses, algebraically</summary>
+<pre>
+SOURCES                           USES
+───────                           ────
+Bridge          £250,000          Purchase Price   £2,361,313
+Bank            £826,459          Min Cash         £250,000
+Earn-out        £337,330          Trx Costs        £250,000
+Vendor Loan     £202,398          Fin Costs        £16,529
+Equity        £1,261,654
+              ──────────                           ──────────
+Total         £2,877,842          Total            £2,877,842  ✓
+
+DERIVATION OF EQUITY CHEQUE:
+Equity = Total Uses − (Bridge + Bank + EO + VL)
+       = £2,877,842 − (£250,000 + £826,459 + £337,330 + £202,398)
+       = £2,877,842 − £1,616,188
+       = £1,261,654  ✓
+
+RECONCILIATION TO BRIDGE:
+Sellers receive:
+  EV                           £2,361,313
+  + Net cash (gross − min)     £1,649,811
+  − NWC adjustment             (£204,303)
+  = Total equity value         £3,806,820
+
+Funded by:
+  Net cash already in biz      £1,649,811  (sellers keep this)
+  + Proceeds from new debt     £826,459    (bank) ↘
+  + Equity from buyer          £1,261,654          │→ These flow to sellers
+  − Trx costs                  (£250,000)          │   minus costs and
+  − Fin costs                  (£16,529)           │   deferred amounts
+  − NWC adj (seller gives back)(£204,303)   ↗
+  = Day-1 cash to sellers      £3,267,091
+
+  + Deferred: EO               £337,330
+  + Deferred: VL               £202,398
+  = Total to sellers           £3,806,820  ✓ = Equity Value  ✓
+</pre>
+</details>
+
+<!-- ============================================================ -->
+<h2>§4 — Interactive Scenario Builder</h2>
+
+<div class="interactive">
+<p style="font-family:var(--mono);font-size:.7rem;color:var(--dim);text-transform:uppercase;letter-spacing:.1em;margin-bottom:.8rem">Adjust deal parameters — watch everything recalculate</p>
+
+<div class="slider-row">
+<div class="slider-group">
+<label>Entry Multiple</label>
+<input type="range" id="sl-mult" min="3" max="6" step="0.25" value="3.5">
+<div class="val" id="v-mult">3.5×</div>
+</div>
+<div class="slider-group">
+<label>Bank Debt (× EBITDA)</label>
+<input type="range" id="sl-bank" min="0.5" max="2" step="0.05" value="1.225">
+<div class="val" id="v-bank">1.2×</div>
+</div>
+<div class="slider-group">
+<label>Earn-out (× EBITDA)</label>
+<input type="range" id="sl-eo" min="0" max="1.5" step="0.05" value="0.5">
+<div class="val" id="v-eo">0.5×</div>
+</div>
+</div>
+<div class="slider-row">
+<div class="slider-group">
+<label>Vendor Loan (× EBITDA)</label>
+<input type="range" id="sl-vl" min="0" max="1" step="0.05" value="0.3">
+<div class="val" id="v-vl">0.3×</div>
+</div>
+<div class="slider-group">
+<label>Min Cash (£k)</label>
+<input type="range" id="sl-mincash" min="100" max="500" step="25" value="250">
+<div class="val" id="v-mincash">£250k</div>
+</div>
+<div class="slider-group">
+<label>Trx Costs (£k)</label>
+<input type="range" id="sl-trx" min="100" max="400" step="25" value="250">
+<div class="val" id="v-trx">£250k</div>
+</div>
+</div>
+
+<div id="result-grid">
+<div class="card"><div class="card-label">Enterprise Value</div><div class="card-val" id="r-ev">£2.36m</div><div class="card-sub" id="r-ev-x">3.5× EBITDA</div></div>
+<div class="card"><div class="card-label">Equity Cheque</div><div class="card-val accent" id="r-eq">£1.26m</div><div class="card-sub" id="r-eq-x">1.87× EBITDA</div></div>
+<div class="card"><div class="card-label">Day-1 Cash to Sellers</div><div class="card-val pos" id="r-d1">£3.27m</div><div class="card-sub" id="r-d1-pct">85.8% of total</div></div>
+<div class="card"><div class="card-label">Total to Sellers</div><div class="card-val" id="r-tot">£3.81m</div><div class="card-sub" id="r-tot-x">5.64× EBITDA</div></div>
+</div>
+
+<div style="margin-top:1rem">
+<div class="card-label">Equity as % of Total Sources</div>
+<div style="background:var(--surface2);border-radius:6px;height:30px;margin:.3rem 0;overflow:hidden;display:flex">
+<div id="bar-bridge" style="background:var(--gold);height:100%;transition:width .3s" title="Bridge"></div>
+<div id="bar-bank" style="background:var(--accent2);height:100%;transition:width .3s" title="Bank"></div>
+<div id="bar-eo" style="background:#7a5a2e;height:100%;transition:width .3s" title="Earn-out"></div>
+<div id="bar-vl" style="background:#5a7a2e;height:100%;transition:width .3s" title="VL"></div>
+<div id="bar-eq" style="background:var(--accent);height:100%;transition:width .3s" title="Equity"></div>
+</div>
+<div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:.58rem;color:var(--dim)">
+<span>🟤 Bridge</span><span>🔵 Bank</span><span>🟫 Earn-out</span><span>🟢 VL</span><span>🔴 Equity (<span id="eq-pct">44%</span>)</span>
+</div>
+</div>
+</div>
+
+<script>
+const EBITDA = 674660.73;
+const GROSS_CASH = 1918781.07;
+const NWC_ADJ = -204303.17;
+const FIN_COST_PCT = 0.02; // 2% of bank debt
+
+function fmt(n){return (n>=0?'':'−') + '£' + Math.abs(n/1e6).toFixed(2) + 'm'}
+function fmtk(n){return (n>=0?'':'−') + '£' + Math.round(Math.abs(n)/1000) + 'k'}
+function fmtx(n){return (n/EBITDA).toFixed(2) + '×'}
+function pct(n,d){return (n/d*100).toFixed(1) + '%'}
+
+function update(){
+  const mult = +document.getElementById('sl-mult').value;
+  const bankX = +document.getElementById('sl-bank').value;
+  const eoX = +document.getElementById('sl-eo').value;
+  const vlX = +document.getElementById('sl-vl').value;
+  const minCash = +document.getElementById('sl-mincash').value * 1000;
+  const trxCost = +document.getElementById('sl-trx').value * 1000;
+
+  // Calculations
+  const ev = mult * EBITDA;
+  const bank = bankX * EBITDA;
+  const eo = eoX * EBITDA;
+  const vl = vlX * EBITDA;
+  const finCost = bank * FIN_COST_PCT;
+  const netCash = GROSS_CASH - minCash;
+
+  // Uses
+  const totalUses = ev + minCash + trxCost + finCost;
+
+  // Equity = plug
+  const equity = totalUses - (minCash + bank + eo + vl);
+  const totalSources = totalUses;
+
+  // Bridge
+  const equityValue = ev + netCash + NWC_ADJ;
+  const day1 = equityValue - eo - vl;
+
+  // Display sliders
+  document.getElementById('v-mult').textContent = mult.toFixed(2) + '×';
+  document.getElementById('v-bank').textContent = bankX.toFixed(2) + '×';
+  document.getElementById('v-eo').textContent = eoX.toFixed(2) + '×';
+  document.getElementById('v-vl').textContent = vlX.toFixed(2) + '×';
+  document.getElementById('v-mincash').textContent = fmtk(minCash);
+  document.getElementById('v-trx').textContent = fmtk(trxCost);
+
+  // Results
+  document.getElementById('r-ev').textContent = fmt(ev);
+  document.getElementById('r-ev-x').textContent = mult.toFixed(1) + '× EBITDA';
+  document.getElementById('r-eq').textContent = fmt(equity);
+  document.getElementById('r-eq-x').textContent = fmtx(equity) + ' EBITDA';
+  document.getElementById('r-d1').textContent = fmt(day1);
+  document.getElementById('r-d1-pct').textContent = pct(day1, equityValue) + ' of total';
+  document.getElementById('r-tot').textContent = fmt(equityValue);
+  document.getElementById('r-tot-x').textContent = fmtx(equityValue) + ' EBITDA';
+
+  // Bar chart
+  const b = minCash, bk = bank, e = eo, v = vl, q = Math.max(0, equity);
+  const tot = b + bk + e + v + q;
+  document.getElementById('bar-bridge').style.width = pct(b, tot);
+  document.getElementById('bar-bank').style.width = pct(bk, tot);
+  document.getElementById('bar-eo').style.width = pct(e, tot);
+  document.getElementById('bar-vl').style.width = pct(v, tot);
+  document.getElementById('bar-eq').style.width = pct(q, tot);
+  document.getElementById('eq-pct').textContent = (q/tot*100).toFixed(0) + '%';
+
+  // Color equity red if negative
+  document.getElementById('r-eq').style.color = equity < 0 ? 'var(--red)' : 'var(--accent)';
+}
+
+document.querySelectorAll('input[type=range]').forEach(s => s.addEventListener('input', update));
+update();
+</script>
+
+<!-- ============================================================ -->
+<h2>§5 — The Four Options Side by Side</h2>
+
+<p>The model tests four financing scenarios. Here they are with full bridge decomposition:</p>
+
+<table>
+<tr><th></th><th>Option 1<br><span style="font-weight:400;text-transform:none">Lowball</span></th><th>Option 2<br><span style="font-weight:400;text-transform:none">Base</span></th><th>Option 3<br><span style="font-weight:400;text-transform:none">Stretch</span></th><th>Option 4<br><span style="font-weight:400;text-transform:none">Ceiling</span></th></tr>
+<tr class="section-head"><td colspan="5">Valuation</td></tr>
+<tr><td>Multiple</td><td>3.50×</td><td>4.00×</td><td>4.50×</td><td>5.00×</td></tr>
+<tr><td>EV</td><td>£2,361k</td><td>£2,699k</td><td>£3,036k</td><td>£3,373k</td></tr>
+<tr class="section-head"><td colspan="5">Sources (× EBITDA)</td></tr>
+<tr><td>Bank</td><td>1.22×</td><td>1.40×</td><td>1.50×</td><td>1.50×</td></tr>
+<tr><td>Earn-out</td><td>0.50×</td><td>0.60×</td><td>0.75×</td><td>1.00×</td></tr>
+<tr><td>Vendor Loan</td><td>0.30×</td><td>0.40×</td><td>0.50×</td><td>0.60×</td></tr>
+<tr><td><strong>Equity</strong></td><td><strong>1.48×</strong></td><td><strong>1.60×</strong></td><td><strong>1.75×</strong></td><td><strong>1.90×</strong></td></tr>
+<tr class="section-head"><td colspan="5">Bridge Output</td></tr>
+<tr><td>Total equity value to sellers</td><td>£3,807k</td><td>£4,144k</td><td>£4,482k</td><td>£4,819k</td></tr>
+<tr><td>Day-1 cash to sellers</td><td>£3,267k</td><td>£3,469k</td><td>£3,639k</td><td>£3,741k</td></tr>
+<tr><td>Deferred %</td><td>14.2%</td><td>16.3%</td><td>18.8%</td><td>22.4%</td></tr>
+<tr class="section-head"><td colspan="5">Debt Terms</td></tr>
+<tr><td>Bank interest</td><td>9%</td><td>9%</td><td>9%</td><td>9%</td></tr>
+<tr><td>VL interest (cash)</td><td>7%</td><td>7%</td><td>5%</td><td>5%</td></tr>
+<tr><td>VL interest (PIK)</td><td>0%</td><td>0%</td><td>2%</td><td>2%</td></tr>
+</table>
+
+<div class="ann">
+<strong>The pattern Ann should see:</strong> As the multiple goes up, the deferred % also goes up — the buyer is bridging the gap between what they can fund Day-1 and the higher price by promising the sellers more deferred consideration. Option 4 (5.0×, £3.37m EV) means 22% of the sellers' proceeds are deferred. This is the buyer saying: "I'll pay your price, but only if you believe in the business enough to wait for part of it." It's a risk-sharing mechanism — the sellers bear 22% of the downside risk in exchange for the upside of a higher headline price.
+</div>
+
+<!-- ============================================================ -->
+<h2>§6 — Credit Metrics & Lender's Perspective</h2>
+
+<div class="grid">
+<div class="card"><div class="card-label">Entry Leverage (Total Debt / EBITDA)</div><div class="card-val">2.0×</div><div class="card-sub">Bank 1.2× + VL 0.3× + EO 0.5×</div></div>
+<div class="card"><div class="card-label">EBITDA / Cash Interest</div><div class="card-val pos">8.2×</div><div class="card-sub">Covenant typically ≥3.0×. Very comfortable.</div></div>
+<div class="card"><div class="card-label">EBITDA / Total Debt Service</div><div class="card-val pos">2.5×</div><div class="card-sub">Incl. mandatory amort. + EO repay. ≥1.5× target.</div></div>
+<div class="card"><div class="card-label">LFCF / Total Debt Service</div><div class="card-val pos">1.6×</div><div class="card-sub">FCF-based DSCR. >1.0× = self-financing.</div></div>
+</div>
+
+<div class="ann green">
+<strong>The business can comfortably service the debt.</strong> It generates £455k of LFCF in Year 1 against £282k of total debt service. The bank gets repaid rapidly: net debt turns net cash by Year 4 (model row 137-138). A lender like OakNorth or Shawbrook will look at this and see: (a) profitable business, (b) low leverage, (c) strong cash conversion, (d) sticky recurring revenue. The main question they'll raise is AI disruption risk on the agency revenue — prepare a thoughtful answer for this.
+</div>
+
+<!-- ============================================================ -->
+<h2>§7 — The Errors & Open Issues</h2>
+
+<table>
+<tr><th>#</th><th>Issue</th><th>Where</th><th>Impact</th></tr>
+<tr><td>1</td><td>Returns (IRR/MOIC) in Output Summary still reference old model — not linked to v6 logic</td><td>Output Summary B22-B28</td><td class="neg">All return numbers unreliable</td></tr>
+<tr><td>2</td><td>#REF! errors in P&L & BS sheet (F38), and entity sheets (F38 on MML, CH, Basker)</td><td>Multiple sheets</td><td>Broken cross-references</td></tr>
+<tr><td>3</td><td>NWC normalised at zero — arguably should be negative given structural deferred income</td><td>GROUP B108</td><td>Overstates seller adjustment by ~£100-200k</td></tr>
+<tr><td>4</td><td>Interco not separately shown in bridge — relying on implicit cash reduction</td><td>GROUP B101-123</td><td>Negotiation risk if sellers argue cash should be higher</td></tr>
+<tr><td>5</td><td>LTM EBITDA (£675k) is average of FY25 + FY26 projection — not a clean LTM</td><td>Model J70</td><td>Should be trailing 12 months from close date</td></tr>
+<tr><td>6</td><td>No FX sensitivity — MMI is 65% of pre-elim revenue, all in USD</td><td>Model B19</td><td>±5% GBP/USD = ~±£35k EBITDA swing</td></tr>
+<tr><td>7</td><td>Earn-out milestones (£620k/£650k/£750k) all beaten in base case — no downside test</td><td>Model J118-L118</td><td>100% payout assumed. What if FY24 repeats?</td></tr>
+</table>
+
+<!-- ============================================================ -->
+<div class="divider"></div>
+
+<h2>§8 — Cheat Sheet: Questions to Ask Yourself</h2>
+
+<div class="ann blue">
+<strong>Before you present any bridge to IC, run through this checklist:</strong><br><br>
+☐ Does Total Sources = Total Uses? (If not, something is missing.)<br>
+☐ Does the equity cheque = Total Uses minus all non-equity sources? (The plug test.)<br>
+☐ Does the equity value to sellers = EV + net cash + NWC adjustment? (The bridge identity.)<br>
+☐ Does Day-1 cash + deferred = total equity value? (The consideration split check.)<br>
+☐ Is every balance sheet item classified? (Cash, debt, WC, equity, fixed asset — no orphans.)<br>
+☐ Are intercompany items handled consistently? (Either explicit deduction OR reflected in lower cash — not both, not neither.)<br>
+☐ Is the minimum cash justified? (1.5 months of fixed opex? What's the RCF backstop?)<br>
+☐ Is the NWC normalisation level defensible? (What does the 3-year average say? Is negative NWC structural?)<br>
+☐ Has someone stress-tested the earn-out? (What if milestones are missed — what's the revised Day-1 cost?)<br>
+☐ Are the debt terms market? (9% senior is fair for a UK SME. 7% cash on VL is tight — sellers will push.)<br>
+</div>
+
+<div style="margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);font-family:var(--mono);font-size:.6rem;color:var(--dim)">
+Model v6 · Option 1 · All figures from unaudited management accounts · Not investment advice · For internal training only
+</div>
+
+</body>
+</html>
